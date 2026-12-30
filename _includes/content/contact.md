@@ -12,13 +12,6 @@
   name='Bandcamp'
 %}
 
-<h3>Commissions</h3>
-{% include address.html
-  link='https://melom.ing/YyBQl'
-  emoji='♏'
-  name='멜로밍'
-%}
-
 <h3>Contact</h3>
 {% include address.html
   link='mailto:DinirNertan@gmail.com'
